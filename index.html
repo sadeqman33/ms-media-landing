@@ -1113,6 +1113,104 @@
       background: var(--violet);
     }
 
+    /* INDUSTRIES GRID */
+    .ind-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .ind-card {
+      background: #120D20;
+      border: 1px solid var(--deep);
+      border-radius: 16px;
+      padding: 24px 20px;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .ind-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--cosmic);
+    }
+
+    .ind-ico {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(176, 143, 255, 0.08);
+      border: 1px solid rgba(176, 143, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .ind-ico svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--cosmic);
+    }
+
+    .ind-n {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--stardust);
+      margin-bottom: 6px;
+    }
+
+    .ind-d {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .ind-before,
+    .ind-after {
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    .ind-before {
+      background: #0F0A1A;
+      border-right: 3px solid #2A1D50;
+      margin-bottom: 8px;
+    }
+
+    .ind-after {
+      background: rgba(176, 143, 255, 0.05);
+      border-right: 3px solid #B08FFF;
+    }
+
+    .ind-state-lbl {
+      font-size: 10px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .ind-before .ind-state-lbl {
+      color: var(--dust);
+    }
+
+    .ind-after .ind-state-lbl {
+      color: var(--cosmic);
+    }
+
+    .ind-state-txt {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .ind-before .ind-state-txt {
+      color: var(--dust);
+    }
+
+    .ind-after .ind-state-txt {
+      color: var(--stardust);
+    }
+
     /* FOOTER */
     footer {
       background: var(--void);
@@ -1459,6 +1557,158 @@
             </svg></div>
           <div class="srv-n">أنظمة AI مخصصة</div>
           <div class="srv-d">ذكاء اصطناعي لعملك وحده</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- INDUSTRIES -->
+  <section id="industries">
+    <div class="wrap">
+      <div class="sec-hd reveal">
+        <h2 class="sec-ttl">كيف نخدم <em>عملك؟</em></h2>
+        <p class="sec-sub">مهما كان نوع مشروعك — عندنا الحل المناسب</p>
+      </div>
+
+      <div class="ind-grid">
+        <!-- 1 -->
+        <div class="ind-card reveal">
+          <div class="ind-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+          </div>
+          <h3 class="ind-n">متاجر إلكترونية</h3>
+          <p class="ind-d">فيديوهات منتجات تحرق المنافسة</p>
+          <div class="ind-before">
+            <div class="ind-state-lbl">قبل MS Media</div>
+            <div class="ind-state-txt">صور ثابتة · إعلانات باردة · تكلفة تصوير عالية</div>
+          </div>
+          <div class="ind-after">
+            <div class="ind-state-lbl">بعد MS Media ✓</div>
+            <div class="ind-state-txt">فيديو UGC يومي · محتوى يبيع · بدون فريق تصوير</div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="ind-card reveal">
+          <div class="ind-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+          </div>
+          <h3 class="ind-n">مطاعم ومقاهي</h3>
+          <p class="ind-d">محتوى يومي يشهّي ويجذب</p>
+          <div class="ind-before">
+            <div class="ind-state-lbl">قبل MS Media</div>
+            <div class="ind-state-txt">صور مبيّضة · محتوى نادر · وقت ضايع بالتصوير</div>
+          </div>
+          <div class="ind-after">
+            <div class="ind-state-lbl">بعد MS Media ✓</div>
+            <div class="ind-state-txt">محتوى يومي جاهز · ريلز تشتهي · جدول نشر ثابت</div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="ind-card reveal">
+          <div class="ind-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+          </div>
+          <h3 class="ind-n">شركات وخدمات</h3>
+          <p class="ind-d">تعريف احترافي يبني هيبة علامتك</p>
+          <div class="ind-before">
+            <div class="ind-state-lbl">قبل MS Media</div>
+            <div class="ind-state-txt">بروشور قديم · لا حضور رقمي · تصوير مكلف</div>
+          </div>
+          <div class="ind-after">
+            <div class="ind-state-lbl">بعد MS Media ✓</div>
+            <div class="ind-state-txt">هوية رقمية قوية · TVC سينمائي · حضور مستمر</div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="ind-card reveal">
+          <div class="ind-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z">
+              </path>
+            </svg>
+          </div>
+          <h3 class="ind-n">أزياء وموضة</h3>
+          <p class="ind-d">AI Influencer يعرض منتجاتك كمجلات عالمية</p>
+          <div class="ind-before">
+            <div class="ind-state-lbl">قبل MS Media</div>
+            <div class="ind-state-txt">موديل مكلف · استوديو · محدودية الإنتاج</div>
+          </div>
+          <div class="ind-after">
+            <div class="ind-state-lbl">بعد MS Media ✓</div>
+            <div class="ind-state-txt">AI Influencer دائم · إنتاج غير محدود · كتالوج كامل</div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="ind-card reveal">
+          <div class="ind-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+          </div>
+          <h3 class="ind-n">عيادات ومستشفيات</h3>
+          <p class="ind-d">تسويق طبي يبني ثقة المريض</p>
+          <div class="ind-before">
+            <div class="ind-state-lbl">قبل MS Media</div>
+            <div class="ind-state-txt">محتوى جاف · لا تفاعل · صعوبة تصوير الأطباء</div>
+          </div>
+          <div class="ind-after">
+            <div class="ind-state-lbl">بعد MS Media ✓</div>
+            <div class="ind-state-txt">محتوى ثقة · شرح بصري · حضور رقمي طبي</div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="ind-card reveal">
+          <div class="ind-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h3 class="ind-n">وكالات عقارية</h3>
+          <p class="ind-d">عروض سينمائية تبيع القرار قبل الزيارة</p>
+          <div class="ind-before">
+            <div class="ind-state-lbl">قبل MS Media</div>
+            <div class="ind-state-txt">صور عادية · تصوير بطيء · تكلفة إنتاج عالية</div>
+          </div>
+          <div class="ind-after">
+            <div class="ind-state-lbl">بعد MS Media ✓</div>
+            <div class="ind-state-txt">CGI للمشاريع · TVC فاخر · تسليم سريع</div>
+          </div>
         </div>
       </div>
     </div>
