@@ -1122,6 +1122,59 @@
       background: var(--violet);
     }
 
+    /* COMPARISON TABLE */
+    .comp-table-wrap {
+      margin-top: 60px;
+      margin-bottom: 60px;
+      overflow-x: auto;
+    }
+
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+      background: #08050F;
+      border: 1px solid var(--deep);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .comp-table th,
+    .comp-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--deep);
+    }
+
+    .comp-table th {
+      background: #120D20;
+      color: var(--cosmic);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .comp-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comp-table tr:nth-child(even) {
+      background: rgba(18, 13, 32, 0.4);
+    }
+
+    .comp-table td {
+      color: var(--stardust);
+      font-family: 'Outfit', 'Cairo', sans-serif;
+    }
+
+    .comp-table .ch-yes {
+      color: var(--cosmic);
+      font-weight: 900;
+    }
+
+    .comp-table .ch-no {
+      color: var(--muted);
+      opacity: 0.5;
+    }
+
     /* INDUSTRIES GRID */
     .ind-grid {
       display: grid;
@@ -1579,7 +1632,7 @@
             </svg>
           </div>
           <h3 class="ind-n">متاجر إلكترونية</h3>
-          <p class="ind-d">فيديوهات منتجات تحرق المنافسة</p>
+          <p class="ind-d">فيديوهات منتجات تحرك المبيعات وتبني ثقة العميل قبل الشراء</p>
           <div class="ind-before">
             <div class="ind-state-lbl">قبل MS Media</div>
             <div class="ind-state-txt">صور ثابتة · إعلانات باردة · تكلفة تصوير عالية</div>
@@ -1603,7 +1656,7 @@
             </svg>
           </div>
           <h3 class="ind-n">مطاعم ومقاهي</h3>
-          <p class="ind-d">محتوى يومي يشهّي ويجذب</p>
+          <p class="ind-d">محتوى يومي يشهّي ويملأ الطاولات قبل ما تفتح الباب</p>
           <div class="ind-before">
             <div class="ind-state-lbl">قبل MS Media</div>
             <div class="ind-state-txt">صور مبيّضة · محتوى نادر · وقت ضايع بالتصوير</div>
@@ -1632,7 +1685,7 @@
             </svg>
           </div>
           <h3 class="ind-n">شركات وخدمات</h3>
-          <p class="ind-d">تعريف احترافي يبني هيبة علامتك</p>
+          <p class="ind-d">تعريف احترافي يبني هيبة علامتك ويفرق عن المنافسين</p>
           <div class="ind-before">
             <div class="ind-state-lbl">قبل MS Media</div>
             <div class="ind-state-txt">بروشور قديم · لا حضور رقمي · تصوير مكلف</div>
@@ -1654,7 +1707,7 @@
             </svg>
           </div>
           <h3 class="ind-n">أزياء وموضة</h3>
-          <p class="ind-d">AI Influencer يعرض منتجاتك كمجلات عالمية</p>
+          <p class="ind-d">AI Influencer يعرض منتجاتك بأسلوب مجلات الأزياء العالمية</p>
           <div class="ind-before">
             <div class="ind-state-lbl">قبل MS Media</div>
             <div class="ind-state-txt">موديل مكلف · استوديو · محدودية الإنتاج</div>
@@ -1674,7 +1727,7 @@
             </svg>
           </div>
           <h3 class="ind-n">عيادات ومستشفيات</h3>
-          <p class="ind-d">تسويق طبي يبني ثقة المريض</p>
+          <p class="ind-d">تسويق طبي يبني ثقة المريض قبل أي كلمة</p>
           <div class="ind-before">
             <div class="ind-state-lbl">قبل MS Media</div>
             <div class="ind-state-txt">محتوى جاف · لا تفاعل · صعوبة تصوير الأطباء</div>
@@ -1717,10 +1770,54 @@
       <div class="sec-hd reveal">
         <div class="sec-lbl">PRICING</div>
         <h2 class="sec-ttl">الباقات <em>والأسعار</em></h2>
-        <p class="sec-sub">اختر الباقة المناسبة — بدّل في أي وقت</p>
+        <p class="sec-sub" style="color:var(--text); font-size:18px;">اشترِ ثوانيك — استهلكها شلون متريد</p>
+        <p class="sec-sub" style="font-size:14px; margin-top:8px;">كل الباقات تشمل بناء الأفكار الإعلانية وتعديلات بلا
+          حدود ∞</p>
       </div>
       <div class="pc-grid">
 
+        <!-- Package 00 -->
+        <div class="pc reveal">
+          <div class="pc-tier">00 — STARTER</div>
+          <div class="pc-name">ابتداء</div>
+          <div class="pc-disc" style="visibility:hidden;"><span class="pc-orig">$100</span><span class="pc-dpill">بدون
+              خصم</span></div>
+          <div class="pc-pb">
+            <div class="pc-usd"><sup>$</sup>100</div>
+            <div class="pc-iqd">150,000 د.ع / شهر</div>
+          </div>
+          <div class="pc-stats">
+            <div class="ps">
+              <div class="ps-v">100</div>
+              <div class="ps-l">ثانية إجمالي</div>
+            </div>
+            <div class="ps">
+              <div class="ps-v">48h</div>
+              <div class="ps-l">تسليم</div>
+            </div>
+            <div class="ps">
+              <div class="ps-v">30</div>
+              <div class="ps-l">يوم صلاحية</div>
+            </div>
+          </div>
+          <div class="pc-feats">
+            <div class="pf on">
+              <div class="pf-d"></div><span>بناء الأفكار الإعلانية</span>
+            </div>
+            <div class="pf on">
+              <div class="pf-d"></div><span>تعديلات بلا حدود ∞</span>
+            </div>
+            <div class="pf on">
+              <div class="pf-d"></div><span>فيديوهات UGC</span>
+            </div>
+            <div class="pf off">
+              <div class="pf-d"></div><span style="text-decoration: line-through; opacity: 0.5;">AI Influencer</span>
+            </div>
+          </div>
+          <button class="pbtn" onclick="oWA('ابتداء','$100')">اشترك الآن</button>
+        </div>
+
+        <!-- Package 01 -->
         <div class="pc reveal">
           <div class="pc-tier">01 — BASIC</div>
           <div class="pc-name">أساسية</div>
@@ -1730,10 +1827,6 @@
             <div class="pc-iqd">382,500 د.ع / شهر</div>
           </div>
           <div class="pc-stats">
-            <div class="ps">
-              <div class="ps-v">19</div>
-              <div class="ps-l">فيديو / شهر</div>
-            </div>
             <div class="ps">
               <div class="ps-v">300</div>
               <div class="ps-l">ثانية إجمالي</div>
@@ -1758,12 +1851,13 @@
               <div class="pf-d"></div><span>فيديوهات UGC</span>
             </div>
             <div class="pf off">
-              <div class="pf-d"></div><span>AI Influencer</span>
+              <div class="pf-d"></div><span style="text-decoration: line-through; opacity: 0.5;">AI Influencer</span>
             </div>
           </div>
           <button class="pbtn" onclick="oWA('أساسية','$255')">اشترك الآن</button>
         </div>
 
+        <!-- Package 02 -->
         <div class="pc ft reveal">
           <div class="pc-badge">الأكثر مبيعاً</div>
           <div class="pc-tier">02 — ADVANCED</div>
@@ -1774,10 +1868,6 @@
             <div class="pc-iqd">562,500 د.ع / شهر</div>
           </div>
           <div class="pc-stats">
-            <div class="ps">
-              <div class="ps-v">32</div>
-              <div class="ps-l">فيديو / شهر</div>
-            </div>
             <div class="ps">
               <div class="ps-v">500</div>
               <div class="ps-l">ثانية إجمالي</div>
@@ -1808,6 +1898,7 @@
           <button class="pbtn pr" onclick="oWA('متقدمة','$375')">اشترك الآن</button>
         </div>
 
+        <!-- Package 03 -->
         <div class="pc reveal">
           <div class="pc-tier">03 — PREMIUM</div>
           <div class="pc-name">بريميوم</div>
@@ -1817,10 +1908,6 @@
             <div class="pc-iqd">1,050,000 د.ع / شهر</div>
           </div>
           <div class="pc-stats">
-            <div class="ps">
-              <div class="ps-v">63</div>
-              <div class="ps-l">فيديو / شهر</div>
-            </div>
             <div class="ps">
               <div class="ps-v">1000</div>
               <div class="ps-l">ثانية إجمالي</div>
@@ -1851,6 +1938,57 @@
           <button class="pbtn" onclick="oWA('بريميوم','$700')">اشترك الآن</button>
         </div>
 
+      </div>
+
+      <!-- COMPARISON TABLE -->
+      <div class="comp-table-wrap reveal">
+        <h3 style="color:var(--text); margin-bottom:20px; font-size:24px;">مقارنة الباقات</h3>
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th>الباقة</th>
+              <th>الثواني</th>
+              <th>السعر</th>
+              <th>الخصم</th>
+              <th>التسليم</th>
+              <th>AI Influencer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ابتداء</td>
+              <td class="num">100</td>
+              <td class="num">$100</td>
+              <td>—</td>
+              <td class="num">48h</td>
+              <td class="ch-no">✗</td>
+            </tr>
+            <tr>
+              <td>أساسية</td>
+              <td class="num">300</td>
+              <td class="num">$255</td>
+              <td class="num">15%</td>
+              <td class="num">48h</td>
+              <td class="ch-no">✗</td>
+            </tr>
+            <tr style="border-left: 3px solid var(--cosmic);">
+              <td style="color:var(--cosmic); font-weight:800;">متقدمة ★</td>
+              <td class="num">500</td>
+              <td class="num" style="color:var(--text); font-weight:800;">$375</td>
+              <td class="num">25%</td>
+              <td class="num">36h</td>
+              <td class="ch-yes">✓</td>
+            </tr>
+            <tr>
+              <td>بريميوم</td>
+              <td class="num">1000</td>
+              <td class="num">$700</td>
+              <td class="num">30%</td>
+              <td class="num">24h</td>
+              <td class="ch-yes">✓</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
       <!-- CUSTOM -->
