@@ -1247,7 +1247,6 @@
     <div class="nav-links" id="nl">
       <a href="#portfolio">نماذج أعمالنا</a>
       <a href="#services">خدماتنا</a>
-      <a href="#pricing">الباقات</a>
       <a href="#contact" class="nav-cta">تواصل معنا</a>
     </div>
     <button class="nav-tog" onclick="document.getElementById('nl').classList.toggle('open')">
@@ -1305,10 +1304,9 @@
       </div>
       <div class="pf-filters reveal">
         <button class="flt on" data-f="all">الكل</button>
-        <button class="flt" data-f="ugc">UGC</button>
-        <button class="flt" data-f="influencer">AI Influencer</button>
-        <button class="flt" data-f="reels">ريلز</button>
-        <button class="flt" data-f="motion">موشن</button>
+        <button class="flt" data-f="model">تصوير مودل</button>
+        <button class="flt" data-f="skincare">عناية بالبشرة</button>
+        <button class="flt" data-f="auto">إعلان سيارات</button>
       </div>
 
       <!-- ═══════════════════════════════════════════════
@@ -1320,9 +1318,10 @@
          ═══════════════════════════════════════════════ -->
       <div class="vid-grid" id="vg">
 
-        <div class="vid-card reveal" data-f="influencer">
+        <div class="vid-card reveal" data-f="model">
           <div class="vid-thumb">
-            <video src="الاعمال /اني مودل.mp4" loop muted playsinline preload="metadata"></video>
+            <video src="assets/portfolio/model-lina.mp4" poster="assets/portfolio/model-lina.jpg" loop muted playsinline
+              preload="none"></video>
             <div class="play-ov">
               <div class="play-c"><svg viewBox="0 0 24 24">
                   <path d="M5 3l14 9-14 9V3z" />
@@ -1330,15 +1329,33 @@
             </div>
           </div>
           <div class="vid-info">
-            <div class="vid-cat">AI INFLUENCER</div>
+            <div class="vid-cat">تصوير مودل</div>
+            <div class="vid-ttl">إعلان مؤثر (اني مودل لينا)</div>
+            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
+          </div>
+        </div>
+
+        <div class="vid-card reveal" data-f="model">
+          <div class="vid-thumb">
+            <video src="assets/portfolio/model-ani.mp4" poster="assets/portfolio/model-ani.jpg" loop muted playsinline
+              preload="none"></video>
+            <div class="play-ov">
+              <div class="play-c"><svg viewBox="0 0 24 24">
+                  <path d="M5 3l14 9-14 9V3z" />
+                </svg></div>
+            </div>
+          </div>
+          <div class="vid-info">
+            <div class="vid-cat">تصوير مودل</div>
             <div class="vid-ttl">إعلان مؤثر (اني مودل)</div>
             <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
           </div>
         </div>
 
-        <div class="vid-card reveal" data-f="ugc">
+        <div class="vid-card reveal" data-f="skincare">
           <div class="vid-thumb">
-            <video src="الاعمال /غسق سكن كير.mp4" loop empty muted playsinline preload="metadata"></video>
+            <video src="assets/portfolio/skincare-roa.mp4" poster="assets/portfolio/skincare-roa.jpg" loop muted
+              playsinline preload="none"></video>
             <div class="play-ov">
               <div class="play-c"><svg viewBox="0 0 24 24">
                   <path d="M5 3l14 9-14 9V3z" />
@@ -1346,15 +1363,33 @@
             </div>
           </div>
           <div class="vid-info">
-            <div class="vid-cat">UGC</div>
+            <div class="vid-cat">عناية بالبشرة</div>
+            <div class="vid-ttl">إعلان منتج (رؤى سكن وردي)</div>
+            <div class="vid-dsc">فيديو محتوى تفاعلي للمنتجات</div>
+          </div>
+        </div>
+
+        <div class="vid-card reveal" data-f="skincare">
+          <div class="vid-thumb">
+            <video src="assets/portfolio/skincare-ghasaq.mp4" poster="assets/portfolio/skincare-ghasaq.jpg" loop muted
+              playsinline preload="none"></video>
+            <div class="play-ov">
+              <div class="play-c"><svg viewBox="0 0 24 24">
+                  <path d="M5 3l14 9-14 9V3z" />
+                </svg></div>
+            </div>
+          </div>
+          <div class="vid-info">
+            <div class="vid-cat">عناية بالبشرة</div>
             <div class="vid-ttl">إعلان منتج (غسق سكن كير)</div>
             <div class="vid-dsc">فيديو محتوى تفاعلي للمنتجات</div>
           </div>
         </div>
 
-        <div class="vid-card reveal" data-f="motion">
+        <div class="vid-card reveal" data-f="auto">
           <div class="vid-thumb">
-            <video src="الاعمال /فديوت تيوتا-.mp4" loop muted playsinline preload="metadata"></video>
+            <video src="assets/portfolio/auto-toyota.mp4" poster="assets/portfolio/auto-toyota.jpg" loop muted
+              playsinline preload="none"></video>
             <div class="play-ov">
               <div class="play-c"><svg viewBox="0 0 24 24">
                   <path d="M5 3l14 9-14 9V3z" />
@@ -1362,9 +1397,43 @@
             </div>
           </div>
           <div class="vid-info">
-            <div class="vid-cat">MOTION GRAPHIC</div>
+            <div class="vid-cat">إعلان سيارات</div>
             <div class="vid-ttl">إعلان سيارات (تويوتا)</div>
             <div class="vid-dsc">فيديو احترافي لعرض سيارة تويوتا</div>
+          </div>
+        </div>
+
+        <div class="vid-card reveal" data-f="model">
+          <div class="vid-thumb">
+            <video src="assets/portfolio/model-roa.mp4" poster="assets/portfolio/model-roa.jpg" loop muted playsinline
+              preload="none"></video>
+            <div class="play-ov">
+              <div class="play-c"><svg viewBox="0 0 24 24">
+                  <path d="M5 3l14 9-14 9V3z" />
+                </svg></div>
+            </div>
+          </div>
+          <div class="vid-info">
+            <div class="vid-cat">تصوير مودل</div>
+            <div class="vid-ttl">إعلان مؤثر (مودل رؤى)</div>
+            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
+          </div>
+        </div>
+
+        <div class="vid-card reveal" data-f="model">
+          <div class="vid-thumb">
+            <video src="assets/portfolio/model-naba.mp4" poster="assets/portfolio/model-naba.jpg" loop empty muted
+              playsinline preload="none"></video>
+            <div class="play-ov">
+              <div class="play-c"><svg viewBox="0 0 24 24">
+                  <path d="M5 3l14 9-14 9V3z" />
+                </svg></div>
+            </div>
+          </div>
+          <div class="vid-info">
+            <div class="vid-cat">تصوير مودل</div>
+            <div class="vid-ttl">إعلان مؤثر (مودل نبأ)</div>
+            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
           </div>
         </div>
 
@@ -1467,184 +1536,6 @@
   <div class="divider"></div>
 
   <!-- PRICING -->
-  <section id="pricing">
-    <div class="wrap">
-      <div class="sec-hd reveal">
-        <div class="sec-lbl">PRICING</div>
-        <h2 class="sec-ttl">الباقات <em>والأسعار</em></h2>
-        <p class="sec-sub">اختر الباقة المناسبة — بدّل في أي وقت</p>
-      </div>
-      <div class="pc-grid">
-
-        <div class="pc reveal">
-          <div class="pc-tier">01 — BASIC</div>
-          <div class="pc-name">أساسية</div>
-          <div class="pc-disc"><span class="pc-orig">$300</span><span class="pc-dpill">خصم 15%</span></div>
-          <div class="pc-pb">
-            <div class="pc-usd"><sup>$</sup>255</div>
-            <div class="pc-iqd">382,500 د.ع / شهر</div>
-          </div>
-          <div class="pc-stats">
-            <div class="ps">
-              <div class="ps-v">19</div>
-              <div class="ps-l">فيديو / شهر</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">300</div>
-              <div class="ps-l">ثانية إجمالي</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">48h</div>
-              <div class="ps-l">تسليم</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">30</div>
-              <div class="ps-l">يوم صلاحية</div>
-            </div>
-          </div>
-          <div class="pc-feats">
-            <div class="pf on">
-              <div class="pf-d"></div><span>بناء الأفكار الإعلانية</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>تعديلات بلا حدود ∞</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>فيديوهات UGC</span>
-            </div>
-            <div class="pf off">
-              <div class="pf-d"></div><span>AI Influencer</span>
-            </div>
-          </div>
-          <button class="pbtn" onclick="oWA('أساسية','$255')">اشترك الآن</button>
-        </div>
-
-        <div class="pc ft reveal">
-          <div class="pc-badge">الأكثر مبيعاً</div>
-          <div class="pc-tier">02 — ADVANCED</div>
-          <div class="pc-name">متقدمة</div>
-          <div class="pc-disc"><span class="pc-orig">$500</span><span class="pc-dpill">خصم 25%</span></div>
-          <div class="pc-pb">
-            <div class="pc-usd"><sup>$</sup>375</div>
-            <div class="pc-iqd">562,500 د.ع / شهر</div>
-          </div>
-          <div class="pc-stats">
-            <div class="ps">
-              <div class="ps-v">32</div>
-              <div class="ps-l">فيديو / شهر</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">500</div>
-              <div class="ps-l">ثانية إجمالي</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">36h</div>
-              <div class="ps-l">تسليم</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">30</div>
-              <div class="ps-l">يوم صلاحية</div>
-            </div>
-          </div>
-          <div class="pc-feats">
-            <div class="pf on">
-              <div class="pf-d"></div><span>بناء الأفكار الإعلانية</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>تعديلات بلا حدود ∞</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>فيديوهات UGC</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>AI Influencer مجاناً ✓</span>
-            </div>
-          </div>
-          <button class="pbtn pr" onclick="oWA('متقدمة','$375')">اشترك الآن</button>
-        </div>
-
-        <div class="pc reveal">
-          <div class="pc-tier">03 — PREMIUM</div>
-          <div class="pc-name">بريميوم</div>
-          <div class="pc-disc"><span class="pc-orig">$1,000</span><span class="pc-dpill">خصم 30%</span></div>
-          <div class="pc-pb">
-            <div class="pc-usd"><sup>$</sup>700</div>
-            <div class="pc-iqd">1,050,000 د.ع / شهر</div>
-          </div>
-          <div class="pc-stats">
-            <div class="ps">
-              <div class="ps-v">63</div>
-              <div class="ps-l">فيديو / شهر</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">1000</div>
-              <div class="ps-l">ثانية إجمالي</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">24h</div>
-              <div class="ps-l">تسليم VIP</div>
-            </div>
-            <div class="ps">
-              <div class="ps-v">30</div>
-              <div class="ps-l">يوم صلاحية</div>
-            </div>
-          </div>
-          <div class="pc-feats">
-            <div class="pf on">
-              <div class="pf-d"></div><span>بناء الأفكار الإعلانية</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>تعديلات بلا حدود ∞</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>فيديوهات UGC</span>
-            </div>
-            <div class="pf on">
-              <div class="pf-d"></div><span>AI Influencer مجاناً ✓</span>
-            </div>
-          </div>
-          <button class="pbtn" onclick="oWA('بريميوم','$700')">اشترك الآن</button>
-        </div>
-
-      </div>
-
-      <!-- CUSTOM -->
-      <div class="cw reveal">
-        <div class="cw-h">
-          <h3>باقة <em>مخصصة</em></h3>
-          <p>احسب سعرك بنفسك — اختر عدد الفيديوهات</p>
-        </div>
-        <div class="c-row">
-          <div class="cb"><label class="cl">عدد الفيديوهات</label>
-            <div class="cc"><button class="ccb" onclick="ca('v',-1)">−</button>
-              <div class="ccv" id="cv">20</div><button class="ccb" onclick="ca('v',1)">+</button>
-            </div>
-          </div>
-          <div class="cb"><label class="cl">مدة الفيديو (ثانية)</label>
-            <div class="cc"><button class="ccb" onclick="ca('s',-1)">−</button>
-              <div class="ccv" id="cs">16</div><button class="ccb" onclick="ca('s',1)">+</button>
-            </div>
-          </div>
-        </div>
-        <div class="cr">
-          <div class="cri">
-            <div class="crv" id="crv">20</div>
-            <div class="crl">فيديو</div>
-          </div>
-          <div class="cri">
-            <div class="crv" id="crs">320</div>
-            <div class="crl">ثانية</div>
-          </div>
-          <div class="cri">
-            <div class="crv" id="crp">$320</div>
-            <div class="crl">السعر</div>
-          </div>
-        </div>
-        <button class="pbtn pr" style="max-width:340px;margin:0 auto;display:block;" onclick="oWAc()">تواصل لتأكيد
-          الباقة</button>
-      </div>
-    </div>
-  </section>
 
   <div class="divider"></div>
 
@@ -1714,7 +1605,6 @@
     <div class="flinks">
       <a href="#portfolio">نماذج أعمالنا</a>
       <a href="#services">خدماتنا</a>
-      <a href="#pricing">الباقات</a>
       <a href="#contact">تواصل</a>
     </div>
     <div class="fc">© MS MEDIA 2025 · AI MARKETING AGENCY · IRAQ · كل ثانية تبيع</div>
