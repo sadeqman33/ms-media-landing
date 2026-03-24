@@ -1606,6 +1606,7 @@
       <a href="#portfolio">نماذج أعمالنا</a>
       <a href="#services">خدماتنا</a>
       <a href="#contact">تواصل</a>
+      <a href="ai-influencer-policy.html" target="_blank">الشروط والأحكام</a>
     </div>
     <div class="fc">© MS MEDIA 2025 · AI MARKETING AGENCY · IRAQ · كل ثانية تبيع</div>
   </footer>
@@ -1646,22 +1647,9 @@
       if (e.target === this) { this.classList.remove('open'); document.getElementById('mVid').pause(); }
     };
 
-    /* CALC */
-    var cs = { v: 20, s: 16 };
-    function ca(k, d) { cs[k] = Math.min(300, Math.max(1, cs[k] + d)); rc(); }
-    function rc() {
-      var t = cs.v * cs.s;
-      document.getElementById('cv').textContent = cs.v;
-      document.getElementById('cs').textContent = cs.s;
-      document.getElementById('crv').textContent = cs.v;
-      document.getElementById('crs').textContent = t;
-      document.getElementById('crp').textContent = '$' + t;
-    }
-
     /* WHATSAPP */
-    var WA = '9647XXXXXXXXX';
+    var WA = '9647862200088';
     function oWA(p, pr) { window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent('مرحبا MS Media 👋\nأريد الاشتراك بالباقة ' + p + ' (' + pr + ')\nأرجو التواصل معي'), '_blank'); }
-    function oWAc() { var t = cs.v * cs.s; window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent('مرحبا MS Media 👋\nأريد باقة مخصصة:\n• ' + cs.v + ' فيديو × ' + cs.s + ' ثانية\n• إجمالي: ' + t + ' ثانية ($' + t + ')'), '_blank'); }
     function sWA() {
       var n = document.getElementById('wn').value.trim();
       var s = document.getElementById('ws2').value.trim();
