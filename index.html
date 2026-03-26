@@ -1302,142 +1302,210 @@
         <h2 class="sec-ttl">نماذج <em>أعمالنا</em></h2>
         <p class="sec-sub">فيديوهات أنتجناها بالذكاء الاصطناعي — شوف الجودة بعيونك</p>
       </div>
-      <div class="pf-filters reveal">
-        <button class="flt on" data-f="all">الكل</button>
-        <button class="flt" data-f="model">تصوير مودل</button>
-        <button class="flt" data-f="skincare">عناية بالبشرة</button>
-        <button class="flt" data-f="auto">إعلان سيارات</button>
-      </div>
+      <button class="flt on" data-f="all">الكل</button>
+      <button class="flt" data-f="model">تصوير مودل</button>
+      <button class="flt" data-f="skincare">عناية بالبشرة</button>
+      <button class="flt" data-f="auto">إعلان سيارات</button>
+      <button class="flt" data-f="commercial">إعلانات تجارية</button>
+    </div>
 
-      <!-- ═══════════════════════════════════════════════
+    <!-- ═══════════════════════════════════════════════
          كيف تضيف فيديوهاتك:
          1. حط فيديوهاتك في فولدر اسمه "videos" بجانب الـ index.html
          2. غير src="videos/video1.mp4" لاسم فيديوك
          3. غير data-f للفئة: ugc / influencer / reels / motion
          4. غير vid-ttl و vid-dsc للعنوان والوصف
          ═══════════════════════════════════════════════ -->
-      <div class="vid-grid" id="vg">
+    <div class="vid-grid" id="vg">
 
-        <div class="vid-card reveal" data-f="model">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/model-lina.mp4" poster="assets/portfolio/model-lina.jpg" loop muted playsinline
-              preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">تصوير مودل</div>
-            <div class="vid-ttl">إعلان مؤثر (اني مودل لينا)</div>
-            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
+      <div class="vid-card reveal" data-f="model">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/model-lina.mp4" poster="assets/portfolio/model-lina.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
           </div>
         </div>
-
-        <div class="vid-card reveal" data-f="model">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/model-ani.mp4" poster="assets/portfolio/model-ani.jpg" loop muted playsinline
-              preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">تصوير مودل</div>
-            <div class="vid-ttl">إعلان مؤثر (اني مودل)</div>
-            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
-          </div>
+        <div class="vid-info">
+          <div class="vid-cat">تصوير مودل</div>
+          <div class="vid-ttl">إعلان مؤثر (اني مودل لينا)</div>
+          <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
         </div>
-
-        <div class="vid-card reveal" data-f="skincare">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/skincare-roa.mp4" poster="assets/portfolio/skincare-roa.jpg" loop muted
-              playsinline preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">عناية بالبشرة</div>
-            <div class="vid-ttl">إعلان منتج (رؤى سكن وردي)</div>
-            <div class="vid-dsc">فيديو محتوى تفاعلي للمنتجات</div>
-          </div>
-        </div>
-
-        <div class="vid-card reveal" data-f="skincare">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/skincare-ghasaq.mp4" poster="assets/portfolio/skincare-ghasaq.jpg" loop muted
-              playsinline preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">عناية بالبشرة</div>
-            <div class="vid-ttl">إعلان منتج (غسق سكن كير)</div>
-            <div class="vid-dsc">فيديو محتوى تفاعلي للمنتجات</div>
-          </div>
-        </div>
-
-        <div class="vid-card reveal" data-f="auto">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/auto-toyota.mp4" poster="assets/portfolio/auto-toyota.jpg" loop muted
-              playsinline preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">إعلان سيارات</div>
-            <div class="vid-ttl">إعلان سيارات (تويوتا)</div>
-            <div class="vid-dsc">فيديو احترافي لعرض سيارة تويوتا</div>
-          </div>
-        </div>
-
-        <div class="vid-card reveal" data-f="model">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/model-roa.mp4" poster="assets/portfolio/model-roa.jpg" loop muted playsinline
-              preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">تصوير مودل</div>
-            <div class="vid-ttl">إعلان مؤثر (مودل رؤى)</div>
-            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
-          </div>
-        </div>
-
-        <div class="vid-card reveal" data-f="model">
-          <div class="vid-thumb">
-            <video src="assets/portfolio/model-naba.mp4" poster="assets/portfolio/model-naba.jpg" loop empty muted
-              playsinline preload="none"></video>
-            <div class="play-ov">
-              <div class="play-c"><svg viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z" />
-                </svg></div>
-            </div>
-          </div>
-          <div class="vid-info">
-            <div class="vid-cat">تصوير مودل</div>
-            <div class="vid-ttl">إعلان مؤثر (مودل نبأ)</div>
-            <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
-          </div>
-        </div>
-
       </div>
+
+      <div class="vid-card reveal" data-f="model">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/model-ani.mp4" poster="assets/portfolio/model-ani.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">تصوير مودل</div>
+          <div class="vid-ttl">إعلان مؤثر (اني مودل)</div>
+          <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="skincare">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/skincare-roa.mp4" poster="assets/portfolio/skincare-roa.jpg" loop muted
+            playsinline preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">عناية بالبشرة</div>
+          <div class="vid-ttl">إعلان منتج (رؤى سكن وردي)</div>
+          <div class="vid-dsc">فيديو محتوى تفاعلي للمنتجات</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="skincare">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/skincare-ghasaq.mp4" poster="assets/portfolio/skincare-ghasaq.jpg" loop muted
+            playsinline preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">عناية بالبشرة</div>
+          <div class="vid-ttl">إعلان منتج (غسق سكن كير)</div>
+          <div class="vid-dsc">فيديو محتوى تفاعلي للمنتجات</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="auto">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/auto-toyota.mp4" poster="assets/portfolio/auto-toyota.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">إعلان سيارات</div>
+          <div class="vid-ttl">إعلان سيارات (تويوتا)</div>
+          <div class="vid-dsc">فيديو احترافي لعرض سيارة تويوتا</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="model">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/model-roa.mp4" poster="assets/portfolio/model-roa.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">تصوير مودل</div>
+          <div class="vid-ttl">إعلان مؤثر (مودل رؤى)</div>
+          <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="model">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/model-naba.mp4" poster="assets/portfolio/model-naba.jpg" loop empty muted
+            playsinline preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">تصوير مودل</div>
+          <div class="vid-ttl">إعلان مؤثر (مودل نبأ)</div>
+          <div class="vid-dsc">شخصية ذكاء اصطناعي تتحدث للمتابعين</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="model">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/model-alo.mp4" poster="assets/portfolio/model-alo.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">تصوير مودل</div>
+          <div class="vid-ttl">إعلان مؤثر (Alo Models)</div>
+          <div class="vid-dsc">شخصية عرض أزياء بالذكاء الاصطناعي</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="commercial">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/ad-kitchens.mp4" poster="assets/portfolio/ad-kitchens.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">إعلانات تجارية</div>
+          <div class="vid-ttl">إعلان تجاري (إزمير للمطابخ)</div>
+          <div class="vid-dsc">تصميم وبناء مقطع ترويجي احترافي</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="commercial">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/ad-dress.mp4" poster="assets/portfolio/ad-dress.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">إعلانات تجارية</div>
+          <div class="vid-ttl">إعلان فساتين</div>
+          <div class="vid-dsc">تصميم تسويقي لعرض الأزياء بذكاء اصطناعي</div>
+        </div>
+      </div>
+
+      <div class="vid-card reveal" data-f="skincare">
+        <div class="vid-thumb">
+          <video src="assets/portfolio/video-9665.mp4" poster="assets/portfolio/video-9665.jpg" loop muted playsinline
+            preload="none"></video>
+          <div class="play-ov">
+            <div class="play-c"><svg viewBox="0 0 24 24">
+                <path d="M5 3l14 9-14 9V3z" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="vid-info">
+          <div class="vid-cat">عناية بالبشرة</div>
+          <div class="vid-ttl">منتج خل التوت (مودل رؤى)</div>
+          <div class="vid-dsc">استعراض منتجات العناية بشكل جذاب</div>
+        </div>
+      </div>
+
+    </div>
     </div>
   </section>
 
